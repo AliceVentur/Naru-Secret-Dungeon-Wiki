@@ -243,8 +243,8 @@ function tableCreation(){
 				if (["MP", "MW", "HP"].includes(p.cost.split(" ")[1])){
 					if (p.cost.slice(-2) == "HP"){
 						text += translate_hp(p.cost.slice(0, -3), 2);
-					}else{
-						text += "<span class='stat'>" + p.cost + "</span>";
+					}else {
+						text += "<abbr title='"+basic_stats[p.cost.slice(-2)]+"'>" + p.cost + "</abbr>";
 					}
 				}else{
 					text += p.cost;
@@ -252,7 +252,7 @@ function tableCreation(){
 			}
 			else if ((h == 'bonus') & (Object.keys(p).includes("bonus"))){
 				if (["MRT", "DPL", "STW", "ING", "LRN", "SRT", "CBT", "OCBT", "DCBT"].includes(p.bonus.split(" ")[1])){
-					text += "<span class='stat'>" + p.bonus + "</span>";
+					text += "<abbr title='"+basic_stats[p.bonus.split(" ")[1]]+"'>" + p.bonus + "</abbr>";
 				}else{
 					text += p.bonus;
 				}

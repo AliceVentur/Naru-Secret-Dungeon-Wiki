@@ -102,6 +102,12 @@ details table{
 #trees details{
   background-color: var(--trees);
 }
+#flowers details{
+  background-color: var(--flowers);
+}
+#small_reptiles details{
+  background-color: var(--small_reptiles);
+}
 
 #heat details{
   background-color: var(--heat);
@@ -144,14 +150,14 @@ li {
 	<li><a href="#abominations">Abominations Biome</a> (Completed)</li>
 	<li><a href="#beast_yokai">Beast Yokai Biome</a></li>
 	<li><a href="#carnivorous_plants">Carnivorous Plants Biome</a></li>
-	<li><a href="#flowers">Flower Biome</a> (9/8)</li>
+	<li><a href="#flowers">Flower Biome</a> (Completed)</li>
 	<li><a href="#forgotten_terrors">Forgotten Terrors Biome</a></li>
 	<li><a href="#guardian_undead">Guardian Undead Biome</a></li>
 	<li><a href="#incorporeal_undead">Incorporeal Undead Biome</a> (Completed)</li>
 	<li><a href="#land_arthropods">Land-Based Arthropod Biome</a> (Completed)</li>
 	<li><a href="#large_reptiles">Large Reptiles Biome</a></li>
-	<li><a href="#small_mammals">Small Mammals Biome</a> (0/8)</li>
-	<li><a href="#small_reptiles">Small Reptiles Biome</a> (11/8)</li>
+	<li><a href="#small_mammals">Small Mammals Biome</a> (4/8)</li>
+	<li><a href="#small_reptiles">Small Reptiles Biome</a> (Completed)</li>
 	<li><a href="#trees">Tree Biome</a> (Completed)</li>
 </details>
 <details><summary>Elemental Biomes:</summary>
@@ -162,7 +168,7 @@ li {
 	<li>Darkness Elemental Biome (2/3 families to unlock)</li>
 	<li>Earth Elemental Biome (2/3 families to unlock)</li>
 	<li>Electricity Elemental Biome (2/3 families to unlock)</li>
-	<li>Emotion Elemental Biome (2/3 families to unlock)</li>
+	<li>Emotion Elemental Biome (0/16)</li>
 	<li>Fire Elemental Biome (0/16)</li>
 	<li><a href="#heart">Heart Elemental Biome</a></li>
 	<li><a href="#heat">Heat Elemental Biome</a> (Completed)</li>
@@ -381,7 +387,7 @@ A large circular area of heavy gray dust with a small meteorite embedded in the 
 <p>Special: Evolutionary Room for Colours Out of Space and all creatures that evolve from them. Whenever a Colour or Colour-Touched creature in this room deals at least one moderate damage to an opponent, it gains one stack of <span class="stack">Age</span>. The damaged creature has an increased chance to gain the Colour-Touched Mutation from any Colours in the room</p>
 <p>Bait: 1 Uncommon Cosmic Chest buried underneath the meteorite</p>
 </td></tr></table></div>
-<div class="rightcol"><table><tr class="roomholder"><td>Astral Windmill</td><td>Cost: 9 Mana and 2 Essence, Upkeep: 3</td><td>Upkeep:  Mana</td></tr>
+<div class="rightcol"><table><tr class="roomholder"><td>Astral Windmill</td><td>Cost: 9 Mana and 2 Essence</td><td>Upkeep: 3 Mana</td></tr>
 <tr><td></td><td colspan="2"><blockquote>
 A sideways windmill of prismatic glass slowly spinning over the open void of space</blockquote></td></tr><tr><td colspan="3">
 <p>Special: Evolutionary Room for Haunting Cacophonies and all creatures that evolve from them. The linked Contractee and creatures that evolve from Haunting Cacophonies gain Immunity to any effect that would negatively alter or restrict their Movement</p>
@@ -514,6 +520,40 @@ A sideways windmill of prismatic glass slowly spinning over the open void of spa
 <tr><td><span class="stat">+3 DPL</span><br><span class="stat">+1 CBT</span><br><span class="trait">Solar Photosynthesis</span><br><span class="trait">Preparation (Channel)</span></td></tr>
 
 <tr><td><span class="stat">+2 MP</span><br><span class="stat">+1 CBT</span><br><span class="trait">Preparation (Invigorate)</span><br>either Blooming Transformation or Dreams of a Wild Meadow<br>???</td></tr>
+
+<tr><td colspan="3"><details><summary>Flowers Rooms:</summary>
+<div class="rooms">
+
+<div class="leftcol"><table><tr class="roomholder"><td>Pristine Pond</td><td>Cost: 8 Mana and 4 Essence</td><td>Upkeep: 0 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+A perfectly clear pond of fresh mountain water</blockquote></td></tr><tr><td colspan="3">
+<p>Special: Provides freshwater</p>
+<p>Special: Reduces total Upkeep of the floor by 1, plus 1 for every room adjacent to it</p>
+<p>Restrictions: Flower Biome only. Limit of 2 per floor</p>
+</td></tr></table></div>
+<div class="rightcol"><table><tr class="roomholder"><td>Petal Temple</td><td>Cost: 12 Mana and 5 Essence</td><td>Upkeep: 3 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+A large shining pink flower enclosed within</blockquote></td></tr><tr><td colspan="3">
+<p>Special: A creature touching the flower can spend <span class="stat">2 MP</span>. This spawns a Petal Totem on the floor if the floor does not already have one. Upon destroying all Petal Totems on the floor, the creature can return to this temple in order to gain knowledge of the <span class='spell'>Petal Wind</span> spell</p>
+<p>Restrictions: Limit of 1 per floor</p>
+</td></tr></table></div>
+
+<div class="leftcol"><table><tr class="roomholder"><td>Hidden Valley</td><td>Cost: 10 Mana and 4 Essence</td><td>Upkeep: 3 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+A lush windswept valley tucked within easily climbable rocky ledges</blockquote></td></tr><tr><td colspan="3">
+<p>Special: If the hidden valley is surrounded by rooms on all side, reduce the Respawn Speed of all Flower minions that are connected to Sigils on this floor by 1 hour. Reduce the Respawn Speed by an additional hour if at least one of the adjacent rooms is a Horde or Boss room</p>
+<p>Restrictions: Flower or Elemental Wood Biomes only. Limit of 1 per floor</p>
+</td></tr></table></div>
+<div class="rightcol"><table><tr class="roomholder"><td>Flower Girl's Meadow</td><td>Cost: 13 Mana and 9 Essence</td><td>Upkeep: 9 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+A field of vibrant flowers in all colors of the rainbow which seem to glow with an eerie brilliance</blockquote></td></tr><tr><td colspan="3">
+<p>Special: Spawns the <span class='familiar'>Child of Apathy</span> unique Nightmare if any of the following conditions are met: <ol><li>All of the Bosses and Queens on this floor are defeated within 24 hours</li><li>The chest in this room is looted</li></ol></p>
+<p>Bait: 1 Rare Standard Chest</p>
+<p>Restrictions: Flower Biome only. Limit of 1 in the Dungeon</p>
+</td></tr></table></div>
+
+</div>
+</details></td></tr>
 </table>
 
 <table class="biome" id="forgotten_terrors"><tr><td colspan="3"><h2>Forgotten Terrors Biome</h2></td></tr>
@@ -908,6 +948,47 @@ An abandoned set of toys including faded model horses, broken plastic lances, an
 <tr><td><span class="stat">+1 STW</span><br><span class="stat">+3 CBT</span><br><span class="trait">Scales</span><br><span class="trait">Heat Senses</span></td></tr>
 
 <tr><td><span class="stat">+1 MP</span><br><span class="stat">+1 MW</span><br><span class="stat">+1 CBT</span><br><span class="trait">Heat Absorption</span><br>either Lamia or Lizard Warrior<br>???</td></tr>
+
+<tr><td colspan="3"><details><summary>Small Reptiles Rooms:</summary>
+<div class="rooms">
+
+<div class="leftcol"><table><tr class="roomholder"><td>Sunning Rock</td><td>Cost: 10 Mana and 2 Essence</td><td>Upkeep: 4 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+An anvil-shaped rocky outcrop resting perfectly within a column of sunshine</blockquote></td></tr><tr><td colspan="3">
+<p>Special: The Upkeep of all Small Reptiles on this floor is reduced by 1 for every 4 Lizard Signs on this floor (to a maximum of 8 at 32 Lizard Signs)</p>
+<p>Restrictions: Small Reptile or Sobek Oasis Biomes only. Limit of 1 per floor</p>
+</td></tr></table></div>
+<div class="rightcol"><table><tr class="roomholder"><td>Aquifer Oasis</td><td>Cost: 8 Mana</td><td>Upkeep: 2 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+A clear blue underground spring rising up from beneath</blockquote></td></tr><tr><td colspan="3">
+<p>Special: All Small Reptiles in this room gain a bonus to <span class='stat'>DCBT</span> equal to the number of Turtle Signs on the floor (to a maximum of +12)</p>
+<p>Restrictions: Small Reptile or Sobek Oasis Biomes only. Limit of 4 per floor</p>
+</td></tr></table></div>
+
+<div class="leftcol"><table><tr class="roomholder"><td>Statue of The Geck</td><td>Cost: 2 Mana and 2 Essence</td><td>Upkeep: 1 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+A large carved stone statue of a gecko-like beast</blockquote></td></tr><tr><td colspan="3">
+<p>Special: Counts as 1 Lizard Sign, 1 Snake Sign, and 1 Turtle Sign</p>
+<p>Bait: 1 Uncommon Card Chest. The first Legendary or higher Card Chest opened in this room gives The Geck card</p>
+<p>Restrictions: Small Reptile or Sobek Oasis Biomes only. Limit of 1 per Dungeon</p>
+</td></tr></table></div>
+<div class="rightcol"><table><tr class="roomholder"><td>Reptile Pit</td><td>Cost: 8 Mana</td><td>Upkeep: 2 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+An ornate pit decorated with many drawings of snakes</blockquote></td></tr><tr><td colspan="3">
+<p>Special: All Small Reptiles in this room gain a bonus to <span class='stat'>OCBT</span> equal to the number of Snake Signs on the floor (to a maximum of +12)</p>
+<p>Restrictions: Small Reptile or Sobek Oasis Biomes only. Limit of 4 per floor</p>
+</td></tr></table></div>
+
+<div class="leftcol"><table><tr class="roomholder"><td>Glyph Wheels</td><td>Cost: 9 Mana and 3 Essence</td><td>Upkeep: 4 Mana</td></tr>
+<tr><td></td><td colspan="2"><blockquote>
+A tall obsidian column holding horizontal wheels that bear depictions of snakes, turtles, and lizards</blockquote></td></tr><tr><td colspan="3">
+<p>Special: Small Reptiles on this floor gain special abilities if certain conditions are met <ul><li>If there are at least 4 Snake Signs on the floor, all creatures that rely on Snake Signs may spend <span class='stat'>3 MP</span> as a Brief Action to gain the <span class='buff'>Might</span> buff</li> <li>If there are at least 4 Turtle Signs on the floor, all creatures that rely on Turtle Signs may spend <span class='stat'>3 MP</span> as a Brief Action to gain the <span class='buff'>Barrier</span> buff</li> <li>If there are at least 4 Lizard Signs on the floor, all creatures that rely on Lizard Signs may spend <span class='stat'>2 MP</span> as a Brief Action to gain the <span class='buff'>Regeneration</span> buff</li> <li>If one of these Signs outnumbers both of the other two combined, then creatures that rely on those are treated as if they also rely on the other two Signs</li></ul></p>
+<p>Restrictions: Small Reptile or Sobek Oasis Biomes only. Limit of 1 per floor</p>
+</td></tr></table></div>
+
+
+</div>
+</details></td></tr>
 </table>
 
 <table class="biome" id="trees"><tr><td colspan="3"><h2>Tree Biome</h2></td></tr>

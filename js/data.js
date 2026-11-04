@@ -688,8 +688,11 @@ const creatures = [
 	
 	{name: "[DARK GREEN]", type: 46},
 	
-	{name: "Dim Angelfish", type: 47},
-	{name: "Lesser Tuna", type: 47},
+	{name: "Blinking Doll", type: 47},
+	{name: "Petrified Soul", type: 47},
+	
+	{name: "Dim Angelfish", type: 48},
+	{name: "Lesser Tuna", type: 48},
 ]
 
 const traits2 = [

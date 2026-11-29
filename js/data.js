@@ -280,7 +280,7 @@ const creatures = [
 	{name: "Akane Hasegawa", type: 0, hp: 1, mp: 3, mw: 6, mrt: 12, dpl: 4, stw: 12, ing: 10, lrn: 7, srt: 10, cbt: 14},
 	{name: "Gavroche", type: 2, hp: 0.5, mp: 8, mw: 3, mrt: 5, ing: 6, srt: 14, cbt: 10, range: 2, elems: [0, 4]},
 	{name: "Morgana", type: 0, hp: 1, mp: 7, mw: 7, mrt: 15, dpl: 8, stw: 3, ing: 18, lrn: 11, srt: 18, cbt: 11},
-	{name: "Kurumi (Walnut)", type: 0, hp: 1, mp: 1, mw: 5, mrt: 4, dpl: 3, stw: 10, ing: 22, lrn: 15, srt: 6, cbt: 4},
+	{name: "Kurumi", type: 0, hp: 1, mp: 1, mw: 5, mrt: 4, dpl: 3, stw: 10, ing: 22, lrn: 15, srt: 6, cbt: 4},
 	{name: "Moriarti", type: 2, hp: "Yes", mp: 2, mw: 4, mrt: 18, ing: 28, srt: 4, cbt: 0},
 	{name: "Ryusui Nanami", type: 0, hp: 1, mp: 0, mw: 6, mrt: 10, dpl: 10, stw: 19, ing: 6, lrn: 14, srt: 9, cbt: 6},
 	{name: "Senku Ishigami", type: 0, hp: 1, mp: 0, mw: 3, mrt: 8, dpl: 12, stw: 16, ing: 6, lrn: 24, srt: 6, cbt: 0},
